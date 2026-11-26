@@ -12,7 +12,7 @@ A horror story in exactly two sentences: the smart speaker said goodnight in my 
 node main.ts
 ```
 
-Writes the story to `/output/entry.txt` (188 characters, two sentences, one line, deterministic).
+Writes the story to `/output/entry.txt` (189 characters, two sentences, one line, deterministic).
 
 ---
 
